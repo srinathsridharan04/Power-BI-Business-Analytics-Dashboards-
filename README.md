@@ -27,3 +27,7 @@ Explored employee attrition, department headcount, manager-wise attrition and sa
 Analysed production, products sold, shipping costs, transportation and defect rates.
 
 ![Supply Chain Dashboard](https://drive.google.com/file/d/1Ltq0Xeoik4N-Jbx1B9GZZsxxDQkV3Lln/view?usp=drivesdk)
+
+Author 
+
+Srinath S
