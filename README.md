@@ -26,4 +26,4 @@ Explored employee attrition, department headcount, manager-wise attrition and sa
 ### 5. Supply Chain Management
 Analysed production, products sold, shipping costs, transportation and defect rates.
 
-![Supply Chain Dashboard](https://drive.google.com/uc?export=view&id=10Wld8KpH_I4K4h3uPvkXLOWzYPf1wpYMf)
+![Supply Chain Dashboard](https://drive.google.com/uc?id=10Wld8KpH_I4K4h3uPvkXLOWzYPf1wpYMf&export=view)
